@@ -24,11 +24,11 @@ main: main.cpp REPL.h release.h AuthService.cpp AuthService.h
 	$(CXX) $(CXXFLAGS) main.cpp -o main $(LDFLAGS) $(LDLIBS)
 
 # Standalone demos
-releasedemo: releaseDemo.cpp release.h
-	$(CXX) $(CXXFLAGS) releaseDemo.cpp -o releasedemo $(LDFLAGS) $(LDLIBS)
+releasedemo: Testing/releaseDemo.cpp release.h
+	$(CXX) $(CXXFLAGS) Testing/releaseDemo.cpp -o releasedemo $(LDFLAGS) $(LDLIBS)
 
-requestdemo: requestDemo.cpp release.h
-	$(CXX) $(CXXFLAGS) requestDemo.cpp -o requestdemo $(LDFLAGS) $(LDLIBS)
+requestdemo: Testing/requestDemo.cpp release.h
+	$(CXX) $(CXXFLAGS) Testing/requestDemo.cpp -o requestdemo $(LDFLAGS) $(LDLIBS)
 
 demos: releasedemo requestdemo
 
